@@ -2,4 +2,4 @@ My Profiles
 LeetCode
 I practice Data Structures and Algorithms on LeetCode.
 
-🔗 "Visit My LeetCode Profile" https://leetcode.com/u/Yogitha_25/
+[Click Here to View My LeetCode Profile](https://leetcode.com/u/Yogitha_25/)
